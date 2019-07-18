@@ -35,6 +35,8 @@
 9. We will have utils folder to contain all util functions which we are using for our system.
 10. If you must to use scss or override current scss in our system, please consider to add new class for your changed unless you want to change all related current styles.
 11. CSS naming conversion: Now we did not using styled classes for react, so we can not scope css for component, please consider to add 1 particular class wrapper your component to avoid effect to other component with conflict css.
+12. CSS naming style: Use Hyphen Delimited Strings
+    1. example: instead of .newClass {}, we should you .new-class{}
 12. The example which you can take a look and follow our current logic:
     1. New Order Form page (components/Order/NewOrderForm.js)
     2. My Account page (components/Account/MyAccount.js)
