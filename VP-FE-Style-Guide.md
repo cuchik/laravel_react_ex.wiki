@@ -4,27 +4,34 @@ https://github.com/react-boilerplate/react-boilerplate
 ### ### # There is Front-end Style Guide with our technical React + Laravel
 **Current technicals:** React, redux, redux-saga, formik, yup, lodash, react-s-alert, react-bootstrap-table, immutable, jest, enzym, eslint, prettier, ... View package.json to have more detail
 
-**Folder structure**: Now we are using feature structure, it means we will create 1 container folder with all of related files: container, component, reducer, actions, scss, sub folder (Base on React Boilerplate)
+**Folder structure**: Now we are using **feature structure**, it means we will create 1 container folder with all of related files: container, component, reducer, actions, scss, sub folder (Base on React Boilerplate)
 
 **We are using redux flow to control store and access to store from all components in our system.**
 
 **FE rules:**
 
 ***
+**Follow eslint and make code more and more clean**
+1. Install eslint, prettier plugin (extension) in your Code Editor
+    1. This is 3 extensions for VSCode:
+    * https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig
+    * https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
+    * https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
+***
 **We are using alias to import with absolute url.**
 
-* We should use import components/LoadingIndicator instead of import ../../../components/LoadingIndicator
+* We should use import **components/LoadingIndicator** instead of import ../../../components/LoadingIndicator
 * Root folder is app. So we can use [Folder name] with [Folder name] is child level 1 of app folder.
 
 ***
 
 **Tip for coding**
-1. Try to reuse existing component instead of create new one. Keep in mind do not break or make reused component change that will effect to other page or component
-1. If you must to create new component, you should create new folder or new file instead of add more and more HTMl line in parent component
-1. You must to understand stateless and stateful component. It will help you create react component quickly and help your source code more clean and simple.
+1. Try to **reuse existing component** instead of create new one. Keep in mind **do not break or make reused component change** that will effect to other page or component
+1. If you must to create **new component**, you should create **new folder or new file** instead of add more and more HTMl line in parent component
+1. You must to understand **stateless and stateful component**. It will help you create react component **quickly** and help your source code more clean and simple.
 1. We will have utils folder to contain all util functions which we are using for our system.
-1. If you must to use scss or override current scss in our system, please consider to add new class for your changed unless you want to change all related current styles.
-1. We are using scss, so we should define constants to reuse on other scss files.
+1. If you must to use scss or **override** current scss in our system, **please consider to add new class** for your changed unless you want to change all related current styles.
+1. We are using **scss**, so we should define **variables** to **reuse** on other scss files.
 ***
 **Javascript**
 1. Javascript coding convention, must to follow this coding styleguide: https://github.com/airbnb/javascript
@@ -36,5 +43,4 @@ https://github.com/react-boilerplate/react-boilerplate
 1. CSS naming conversion: Now we did not using styled classes for react, so we can not scope css for component, please consider to add 1 particular class wrapper your component to avoid effect to other component with conflict css.
 1. CSS naming style: Use Hyphen Delimited Strings
     1. example: use .new-class{} instead of .newClass {}
-
 ***
