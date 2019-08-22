@@ -18,19 +18,20 @@ https://github.com/react-boilerplate/react-boilerplate
 
 ***
 
-*** Tip for coding ***
+**Tip for coding**
 1. Try to reuse existing component instead of create new one. Keep in mind do not break or make reused component change that will effect to other page or component
 1. If you must to create new component, you should create new folder or new file instead of add more and more HTMl line in parent component
 1. You must to understand stateless and stateful component. It will help you create react component quickly and help your source code more clean and simple.
 1. We will have utils folder to contain all util functions which we are using for our system.
 1. If you must to use scss or override current scss in our system, please consider to add new class for your changed unless you want to change all related current styles.
+1. We are using scss, so we should define constants to reuse on other scss files.
 ***
-*** Javascript ***
+**Javascript**
 1. Javascript coding convention, must to follow this coding styleguide: https://github.com/airbnb/javascript
 1. Naming convention: use camelCase for variable, parameter, ...
     1. example: use variableTest instead of variable-test
 ***
-*** CSS ***
+**CSS**
 1. CSS priority: we should follow css priority rule instead of using !important, follow this link to have more detail https://www.w3.org//TR/CSS21/cascade.html#important-rules
 1. CSS naming conversion: Now we did not using styled classes for react, so we can not scope css for component, please consider to add 1 particular class wrapper your component to avoid effect to other component with conflict css.
 1. CSS naming style: Use Hyphen Delimited Strings
