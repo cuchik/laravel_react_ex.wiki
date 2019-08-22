@@ -13,10 +13,22 @@ https://github.com/react-boilerplate/react-boilerplate
 ***
 **Follow eslint and make code more and more clean**
 1. Install eslint, prettier plugin (extension) in your Code Editor
-    1. This is 3 extensions for VSCode:
-    * https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig
-    * https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
-    * https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
+    1. There are 3 extensions for VSCode:
+        * https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig
+        * https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
+        * https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
+    1. There are 2 packages for Sublime Text:
+        * https://packagecontrol.io/packages/ESLint
+        * https://packagecontrol.io/packages/JsPrettier
+    1. If we use these plugin (extension), we should have setting to auto format base on eslint after save changed
+1. Always **resolve eslint error or warning** before push code into Git Repo
+***
+**Unit Test**
+1. We have example in some folders:
+    1. utils/example.js -> test file is utils/tests/example.test.js
+    2. containers/App/index.js -> test file is containers/App/tests/index.test.js
+    3. containers/AdminPage/index.js -> test file is containers/AdminPage/tests/index.test.js
+    4. containers/AdminUserPage/[actions, reducer, selsectors].js -> test files are containers/AdminUserPage/tests/[actions, reducer, selsectors].test.js
 ***
 **We are using alias to import with absolute url.**
 
